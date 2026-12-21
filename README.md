@@ -17,8 +17,6 @@ Each stage gets a narrow, single job and its own prompt. [Replace with your real
 - Groq API (LLaMA 3.3 70B) for fast inference
 - Multi-step task decomposition (no agent framework — built the orchestration logic myself)
 
-## Example Output
-[Paste one real roadmap output here — even a partial example makes this far more credible]
 
 ## Run it
 \`\`\`bash
