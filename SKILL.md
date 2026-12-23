@@ -123,7 +123,7 @@ The original Python implementation uses:
 
 - Python
 - Groq API
-- LLaMA 3.3 70B Versatile model
+- GPT-OSS 120B model served through the Groq API
 
 Preserve its original three-step workflow:
 
